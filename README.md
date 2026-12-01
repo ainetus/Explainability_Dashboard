@@ -1,4 +1,4 @@
-# T2.3_explainability_dashboard
+# Explainability dashboard
 This repository provides an explainability panel for RL agents developed for Power Grid use case. It is related to Task 2.3 of AI4REALNET project.
 
 
